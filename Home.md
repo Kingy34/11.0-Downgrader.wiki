@@ -1,0 +1,2 @@
+#Welcome to the 11.0-Downgrader wiki!
+This may brikk, so pls dun su meh [liek mr. su3 here](https://github.com/TheKingy34/11.0-Downgrader/issues/1) os pls cos i ant gut muney. donat ut me teknitin (0800-kys1234) pls thx
